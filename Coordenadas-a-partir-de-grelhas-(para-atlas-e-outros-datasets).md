@@ -3,8 +3,11 @@ Quando as coordenadas dos dados de origem estejam no formato de grelhas (e.g. at
 
 | Termo DwC      | Cálculo |
 | -------------- | ----------- |
-| `decimalLatitude`      | determinar a coordenada do centroide de cada célula       |
-| `decimalLongitude`   | determinar a coordenada do centroide de cada célula        |
+| `decimalLatitude`      | determinar a coordenada do centro de cada célula, normalmente no SRS WGS84       |
+| `decimalLongitude`   | determinar a coordenada do centro de cada célula, normalmente no SRS WGS84        |
+| `geodeticDatum`      | colocar o datum do SRS (normalmente será WGS84     |
+| `coordinateUncertaintyInMeters `   | determinar a distância em metros entre a coordenada do centro da quadrícula 
+e o ponto mais distante da célula. Normalmente será igual à diagonal da célula, que pode ser determinada aplicando o teorema de  Pitágoras |       |
 
 
 
