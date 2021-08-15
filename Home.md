@@ -8,4 +8,5 @@ O objectivo deste wiki é consolidar as questões colocadas e resolvidas no [Sla
 
 - [Conversão de Ficheiros](https://github.com/PORBIOTA/PORBIOTA-ICNF/wiki/Convers%C3%A3o-de-ficheiros)
 - [Metadados](https://github.com/PORBIOTA/PORBIOTA-ICNF/wiki/Metadados-dos-datasets-ICNF)
-- https://github.com/PORBIOTA/PORBIOTA-ICNF/wiki/Coordenadas-a-partir-de-grelhas-(para-atlas-e-outros-datasets)
+- [Obtenção de coordenadas de grelhas]https://github.com/PORBIOTA/PORBIOTA-ICNF/wiki/Coordenadas-a-partir-de-grelhas-(para-atlas-e-outros-datasets)
+- [Q&A Conversão para Darwin Core]https://github.com/PORBIOTA/PORBIOTA-ICNF/wiki/Q&A-sobre-converter-para-dados-para-formato-Darwin-Core
