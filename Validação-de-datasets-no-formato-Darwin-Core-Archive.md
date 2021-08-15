@@ -1,0 +1,2 @@
+Para verificar como é que o GBIF vai interpretar o dataset que se vai publicar, incluindo os erros que irá encontrar, pode-se usar o  [GBIF Data Validator](https://www.gbif.org/tools/data-validator). Por exemplo, ao submeter o link para o Darwin Core Archive preparado pelo IPT: http://ipt.gbif.pt/ipt/archive.do?r=atlas_anfibios_repteis_obs&v=1.0, obtém-se o seguinte resultado: https://www.gbif.org/tools/data-validator/1622015287150.
+
