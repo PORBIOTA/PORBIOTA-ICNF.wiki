@@ -7,4 +7,4 @@ O objectivo deste wiki é consolidar as questões colocadas e resolvidas no [Sla
 ## Índice
 
 - Conversão de Ficheiros
-- Metadados
+- [Metadados](https://github.com/PORBIOTA/PORBIOTA-ICNF/wiki/Metadados-dos-datasets-ICNF)
