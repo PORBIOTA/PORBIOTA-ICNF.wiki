@@ -15,6 +15,8 @@ Existem outros campos Darwin Core que podem ser incluídos. Pode-se consultar, p
 
 
 ## 2. Casos especiais
+
+(Em discussão, presentemente não se aplica)
 Quando a célula se situe junto à fronteira ou linha de costa, é possível que o centro da célula se situe fora dos limites do território (em Espanha ou no mar). Nestes casos, deve intersectar primeiro a célula com os limites de Portugal, e só depois determinar o centro da célula. Garante-se, assim, que as coordenadas estão dentro dos limites do território. 
 
  
