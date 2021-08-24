@@ -5,10 +5,13 @@ Quando as coordenadas dos dados de origem estejam no formato de grelhas (e.g. at
 | -------------- | ----------- |
 | `decimalLatitude`      | determinar a coordenada do centro de cada célula, normalmente no SRS WGS84       |
 | `decimalLongitude`     | determinar a coordenada do centro de cada célula, normalmente no SRS WGS84       |
+| `verbatimLongitude`     | determinar a coordenada do centro de cada célula, no SRS original do shapefile        |
+| `verbatimLatitudee`     | determinar a coordenada do centro de cada célula, no SRS original do shapefile       |
+| `verbatimSRS`     | sistema de referência usado nas coordenadas verbatim       |
 | `geodeticDatum`        | colocar o datum do SRS (normalmente será WGS84     |
 | `coordinateUncertaintyInMeters `   | determinar a distância em metros entre a coordenada do centro da quadrícula e o ponto mais distante da célula. Normalmente será igual a metada da diagonal da célula, que pode ser determinada aplicando o teorema de  Pitágoras |
 | `coordinatePrecision `      | precisão da coordenada       |
-| `footprintWKT `     | representação no formato Well Known Text dos limites da célula      |
+| `footprintWKT `     | representação no formato Well Known Text dos limites da célula, no SRS original do shapefile     |
 | `footprintSRS `        | sistema de referência usado para a representação Well Known Text dos limites da célula
 
 Existem outros campos Darwin Core que podem ser incluídos. Pode-se consultar, para isso, a página de referência do [Darwin Core](https://dwc.tdwg.org/terms/#location) para a classe `Location`
