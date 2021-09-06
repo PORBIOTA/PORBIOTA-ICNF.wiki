@@ -7,7 +7,7 @@ A conversão para as colunas Darwin Core dos resultados obtidos pelo locationExt
 | muncipality |  municipality, se não houver, city, se não houver, town, se não houver, village |
 | locality | hamlet,se não houver, borough, se não houver, village, se não houver, town, se não houver, city |
 
-No OpenRefine pode-se usar o seguinte código que poderão aplicar directamente nas colunas Darwin Core, mesmo já estando preenchidas com os resultados do CAOP de Portugal. Tenham em atenção o municipality2 e o county2, adaptem consoante esteja a vossa tabela. Ambos esses deverão apontar para a coluna qeu veio do Location Extractor.
+No OpenRefine pode-se usar o seguinte código que poderão aplicar directamente nas colunas Darwin Core, mesmo já estando preenchidas com os resultados do CAOP de Portugal. Tenham em atenção o municipality2 e o county2, adaptem consoante esteja a vossa tabela. Ambos esses deverão apontar para a coluna que veio do Location Extractor.
 
 **stateProvince**
 if(value==null,
